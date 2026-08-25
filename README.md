@@ -80,7 +80,7 @@ Or use VS Code Live Server:
 ## 💡 Future Improvements
 
 * Scientific Calculator
-* Keyboard Input Support
+* Keyboard Input Support -Done
 * Dark/Light Theme
 * Calculation History
 * Percentage Operations
